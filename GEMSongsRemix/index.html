@@ -8,33 +8,25 @@
   * { margin:0; padding:0; box-sizing:border-box; }
   body {
     font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
-    background: #0b0b12;
-    color: #f5f5f7;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 24px;
+    background: linear-gradient(160deg,#0b0b12 0%,#1a0f22 100%);
+    color:#f5f5f7; min-height:100vh;
+    display:flex; justify-content:center; align-items:center; padding:24px;
   }
   .card {
-    background: #16161f;
-    border-radius: 20px;
-    max-width: 480px;
-    width: 100%;
-    padding: 28px;
-    box-shadow: 0 20px 60px rgba(0,0,0,.5);
+    background:#16161f; border-radius:20px; max-width:480px; width:100%;
+    padding:28px; box-shadow:0 20px 60px rgba(0,0,0,.5);
   }
-  .cover {
-    width: 100%;
-    aspect-ratio: 1;
-    border-radius: 14px;
-    display: block;
-    margin-bottom: 24px;
+  .cover { width:100%; aspect-ratio:1; border-radius:14px; display:block; margin-bottom:24px; }
+  h1 { font-size:1.35rem; line-height:1.4; margin-bottom:8px; }
+  .artist { color:#8ab4f8; font-size:.95rem; margin-bottom:20px; }
+  .meta { color:#9aa0a6; font-size:.85rem; line-height:1.8; }
+  audio { width:100%; margin-top:20px; }
+  .download {
+    display:inline-block; margin-top:18px; padding:12px 22px;
+    background:#8ab4f8; color:#0b0b12; text-decoration:none;
+    border-radius:10px; font-weight:600; font-size:.95rem;
   }
-  h1 { font-size: 1.35rem; line-height: 1.4; margin-bottom: 8px; }
-  .artist { color: #8ab4f8; font-size: .95rem; margin-bottom: 20px; }
-  .meta { color: #9aa0a6; font-size: .85rem; line-height: 1.8; }
-  audio { width: 100%; margin-top: 20px; }
+  .download:hover { background:#aecbfa; }
 </style>
 </head>
 <body>
@@ -45,8 +37,15 @@
     <div class="meta">
       <p>时长：39 分 10 秒 · 320 kbps 高品质</p>
       <p>一首串起邓紫棋 2008—2022 年经典作品的终极混音。</p>
+      <p>音频托管于 GitHub Releases · 支持在线播放与进度拖动</p>
     </div>
-    <audio controls src="remix.mp3">你的浏览器不支持音频播放。</audio>
+    <audio controls preload="metadata"
+      src="https://github.com/Daijincy/Daijincy.github.io/releases/download/v1.0/remix.mp3">
+      你的浏览器不支持音频播放。
+    </audio>
+    <a class="download"
+      href="https://github.com/Daijincy/Daijincy.github.io/releases/download/v1.0/remix.mp3"
+      download>⬇ 下载 MP3（90 MB）</a>
   </div>
 </body>
 </html>
